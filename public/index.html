@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="da">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#122e26">
+  <title>Kampoverblik</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="/" aria-label="Kampoverblik, forside"><span class="brand-mark">K</span><span>Kampoverblik<small>Holdet bag kampen</small></span></a>
+      <span class="top-label">BEMANDING &amp; POSTER</span>
+    </div>
+  </header>
+  <main class="layout">
+    <section class="intro">
+      <div><p class="eyebrow"><span class="dot"></span> OVERBLIK FØR KAMPSTART</p><h1>Et stærkt hold.<br><em>En god kamp.</em></h1><p>Hold styr på bemandingen, så alle ved, hvor de skal være.</p></div>
+      <div class="intro-icon" aria-hidden="true"><span>✳</span><small>SAMMEN OM<br>KAMPDAGEN</small></div>
+    </section>
+    <div class="content-heading"><div><p class="eyebrow muted">KAMPDAGSPLANEN</p><h2>Bemanding</h2><p>Vælg en kamp for at se fordelingen på posterne.</p></div><button id="new-match" class="button primary" type="button" hidden><span>＋</span> Opret kamp</button></div>
+    <p id="message" class="message" role="status" aria-live="polite"></p>
+    <div class="workspace">
+      <aside class="match-list-panel"><div class="panel-heading"><h3>Kampe</h3><span id="match-count" class="count">0</span></div><div id="match-list" class="match-list"><p class="empty">Indlæser kampe...</p></div></aside>
+      <section id="detail" class="detail" aria-live="polite"><div class="empty-detail"><div class="empty-icon">◷</div><h3>Vælg en kamp</h3><p>Her får du et samlet overblik over kampens poster og bemanding.</p></div></section>
+    </div>
+  </main>
+  <footer><span>KAMPOVERBLIK</span><span>Skabt til et godt samarbejde på kampdagen.</span></footer>
+</body>
+</html>

@@ -1,0 +1,23 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "kampoverblik",
+  "main": "src/index.js",
+  "compatibility_date": "2026-11-29",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": true
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "kampoverblik",
+      "database_id": "ef583542-d9fa-45c7-b782-278c6c00dfa3"
+    }
+  ],
+  "vars": {
+    "TEAM_DOMAIN": "https://INDSAET_TEAM.cloudflareaccess.com",
+    "POLICY_AUD": "INDSAET_APPLICATION_AUD",
+    "LEADER_EMAIL": "INDSAET_TEAMLEDER_EMAIL"
+  }
+}
